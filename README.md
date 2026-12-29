@@ -3,7 +3,7 @@
 //22460118
 Repository: https://github.com/brycerandolph825-crypto/dcit201-assignment2-php-22460118
 
-# Question 1
+## Question 1
 
 Run: `cd q1-encapsulation` then `php index.php`
 
